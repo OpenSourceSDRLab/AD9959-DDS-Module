@@ -1,0 +1,17 @@
+.DS_Store
+# Keil build output
+Obj/
+List/
+Out/
+*.o
+*.obj
+*.crf
+*.d
+*.lst
+*.axf
+*.hex
+*.m51
+*.M51
+*.uvopt
+*.uvgui*
+*.bak
